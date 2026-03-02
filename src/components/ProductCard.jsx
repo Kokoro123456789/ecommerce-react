@@ -5,7 +5,7 @@ export default function ProductCard({product}){
         <div className="product-card" key={product.id}>
                                 <img 
                                 src={product.image} 
-                                alt="" 
+                                alt={product.name} 
                                 className="product-card-image"
                                 />
                             <div className="product-card-content">
